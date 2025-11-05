@@ -1,0 +1,10 @@
+What are core hours?
+What are techsupport hours?
+will DCO page out p3/p4 tickets?
+Is there caller ID from Securian and how does it show up?
+
+What are the devices that Infosys use?
+How long does it take for an Infosys associate to connect to the Securian network
+How long can the Citrix connections remain idle?
+What time are Citrix servers rebooted?
+How long are they offline for?
